@@ -151,6 +151,7 @@ You can learn most of system design without paying. What free material usually l
 
 - [Grokking System Design repo](https://github.com/design-gurus/grokking-system-design) **Free**: the open companion to the Grokking course. It includes system design patterns, worked interview questions, guides for more than 100 companies, paper deep dives, cheat sheets, and one-week to four-week study plans.
 - [Hello Interview: System Design in a Hurry](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) **Free**: a compact written guide to the interview, plus 16 free problem breakdowns.
+- [SystemTutor System Design](https://www.systemtutor.com/courses/system-design/docs) **Free**: a written course for learners who want to practice sizing a short-link service and reasoning through design trade-offs. Free registration unlocks the full course.
 - [freeCodeCamp System Design Course](https://www.youtube.com/watch?v=C842vFY5kRo) **Free**: a two-hour video introduction.
 - [MIT 6.5840: Distributed Systems](https://pdos.csail.mit.edu/6.824/) **Free**: the best-known university course on distributed systems. The labs build Raft and a sharded key-value store. The recorded lectures on the [course YouTube channel](https://www.youtube.com/@6.824) are from an earlier semester, and the material is still current.
 - [Cambridge: Concurrent and Distributed Systems](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/materials.html) **Free**: Martin Kleppmann's lecture notes and videos on clocks, replication, and consensus.
